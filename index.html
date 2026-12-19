@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FASHION. | Fashion Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topbar">
+    <span>🚚 Gratis Ongkir untuk pembelian min. Rp150.000</span>
+    <span class="top-right">Follow Us:　♪　◎　▶　　</span>
+  </div>
+  <header class="header">
+    <a class="logo" href="#home"><span class="hanger">♧</span><span>FASHION.<small>Wear Better, Live Cooler</small></span></a>
+    <nav>
+      <a class="active" href="#home">Beranda</a>
+      <a href="#produk">Kategori⌄</a>
+      <a href="#tentang">Tentang Kami</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+    <label class="search"><input id="searchInput" type="search" placeholder="Cari baju favoritmu..."><button id="searchBtn">⌕</button></label>
+    <button class="cart-icon" id="openCart" aria-label="Buka keranjang">🛒<b id="cartCount">0</b></button>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <img src="assets/hero-fashion.jpg" alt="Model mengenakan koleksi streetwear FASHION">
+      <div class="hero-shade"></div>
+      <div class="hero-copy">
+        <b>FASHION.</b>
+        <h1>FASHION STYLE<br>FOR A BETTER YOU</h1>
+        <p>Tampil lebih keren dengan koleksi terbaru kami!</p>
+        <a href="#produk" class="hero-btn">Belanja Sekarang →</a>
+      </div>
+      <div class="benefits">
+        <div><span>♧</span><p><b>Pengiriman Cepat</b><small>Seluruh Indonesia</small></p></div>
+        <div><span>♢</span><p><b>Transaksi Aman</b><small>100% Terpercaya</small></p></div>
+        <div><span>☏</span><p><b>Customer Service</b><small>Siap Membantu</small></p></div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div><span>▣</span><p>Total Produk<strong>8+ Produk</strong></p></div>
+      <div><span class="star">★</span><p>Rating Toko<strong>5.0/5　<span class="stars">★★★★★</span></strong></p></div>
+    </section>
+
+    <section class="shop-layout" id="produk">
+      <aside class="categories">
+        <h3>✦　Kategori</h3>
+        <button class="category active" data-category="Semua">▣　Semua Produk</button>
+        <button class="category" data-category="Kaos">♟　T-Shirt</button>
+        <button class="category" data-category="Hoodie">♙　Hoodie</button>
+        <button class="category" data-category="Sweater">♧　Sweater</button>
+        <button class="category" data-category="Jaket">♜　Jaket</button>
+        <button class="category" data-category="Kemeja">♧　Kemeja</button>
+      </aside>
+
+      <section class="products-area">
+        <div class="section-title"><h2>🔥 Produk Terlaris</h2><a href="#produk" id="showAll">Lihat Semua →</a></div>
+        <div class="products" id="productGrid"></div>
+      </section>
+    </section>
+
+    <section class="lower">
+      <div class="promo">
+        <img src="assets/promo-fashion.jpg" alt="Promo koleksi pakaian">
+        <div><h2>DISKON<br><small>UP TO</small><br><strong>50%</strong></h2><a href="#produk">Belanja Sekarang →</a></div>
+      </div>
+      <section class="cart-preview">
+        <h3>🛒 Keranjang Belanja</h3>
+        <div id="cartPreview"><p class="muted">Belum ada produk di keranjang.</p></div>
+        <div class="preview-total"><span>Total:</span><strong id="previewTotal">Rp0</strong></div>
+        <button class="black-btn" id="checkoutFromPreview">Lanjut Checkout</button>
+        <button class="outline-btn" id="viewCart">Lihat Keranjang</button>
+      </section>
+      <section class="payments">
+        <h3>▣　Metode Pembayaran</h3>
+        <div class="pay-option">◯　<strong>QRIS</strong><small>Scan QR untuk bayar</small></div>
+        <div class="pay-option">◯　<strong class="dana">● DANA</strong><small>Bayar dengan DANA</small></div>
+        <div class="pay-option bank">◯　<strong>Transfer Bank</strong><small>BCA　 BRI　 BNI　 Mandiri　 BSI</small></div>
+        <p class="secure-note">🔒 Semua pembayaran diproses dengan aman.</p>
+      </section>
+    </section>
+    <section class="about" id="tentang">
+      <div class="about-head">
+        <span class="eyebrow">Tentang Kami</span>
+        <h2>Tentang FASHION.</h2>
+        <p>FASHION menghadirkan pilihan fashion kasual dan streetwear untuk menemani aktivitas sehari-hari. Kami percaya tampil percaya diri tidak harus mahal: bahan nyaman, potongan modern, dan harga yang bersahabat.</p>
+      </div>
+      <div class="about-grid">
+        <article><span>👕</span><h3>Kualitas Terjaga</h3><p>Setiap produk dipilih dengan bahan adem dan jahitan rapi agar nyaman dipakai seharian.</p></article>
+        <article><span>🚚</span><h3>Pengiriman Cepat</h3><p>Pesanan dikemas rapi dan dikirim ke seluruh Indonesia dengan ekspedisi terpercaya.</p></article>
+        <article><span>🔒</span><h3>Transaksi Aman</h3><p>Pembayaran lewat QRIS, DANA, dan transfer bank dengan konfirmasi langsung.</p></article>
+        <article><span>💬</span><h3>Layanan Ramah</h3><p>Tim customer service siap membantu soal ukuran, pesanan, hingga penukaran barang.</p></article>
+      </div>
+      <div class="about-stats">
+        <div><strong>2026</strong><small>Mulai berdiri</small></div>
+        <div><strong>8+</strong><small>Pilihan produk</small></div>
+        <div><strong>8+</strong><small>Pilihan produk</small></div>
+        <div><strong>5.0★</strong><small>Rating toko</small></div>
+      </div>
+    </section>
+
+    <section class="contact" id="kontak">
+      <div class="contact-info">
+        <span class="eyebrow">Kontak</span>
+        <h2>Hubungi Kami</h2>
+        <p>Ada pertanyaan soal produk, ukuran, atau pesanan? Kirim pesan dan kami balas secepatnya.</p>
+        <ul>
+          <li><span>📍</span><p><b>Alamat</b>Jl. Fashion Raya No. 12, Jakarta Selatan</p></li>
+          <li><span>📞</span><p><b>WhatsApp</b><a href="https://wa.me/6283832498175">0838-3249-8175</a></p></li>
+          <li><span>✉️</span><p><b>Email</b><a href="mailto:cs@Fashion.id">cs@Fashion.id</a></p></li>
+          <li><span>🕘</span><p><b>Jam Layanan</b>Senin – Sabtu, 09.00 – 20.00 WIB</p></li>
+        </ul>
+      </div>
+      <form class="contact-form" id="contactForm" novalidate>
+        <h3>Kirim Pesan</h3>
+        <label>Nama<input name="name" required placeholder="Nama kamu"></label>
+        <label>Email<input name="email" type="email" required placeholder="nama@email.com"></label>
+        <label>Pesan<textarea name="message" required rows="4" placeholder="Tulis pesanmu di sini..."></textarea></label>
+        <p class="form-error" id="contactError" role="alert"></p>
+        <button class="black-btn" type="submit">Kirim via WhatsApp</button>
+      </form>
+    </section>
+  </main>
+  <footer><b>FASHION.</b><span>Wear Better, Live Cooler</span><p>© 2026 FASHION. Website Pembelanjaan Baju Online.</p></footer>
+
+  <div class="backdrop" id="backdrop"></div>
+  <aside class="drawer" id="cartDrawer">
+    <div class="drawer-head"><h2>Keranjang Belanja</h2><button id="closeCart">×</button></div>
+    <div id="drawerItems"></div>
+    <div class="drawer-total"><span>Total belanja</span><b id="drawerTotal">Rp0</b></div>
+    <button class="black-btn full" id="checkoutButton">Lanjut Checkout</button>
+  </aside>
+
+  <dialog id="checkoutDialog">
+    <form id="checkoutForm">
+      <button type="button" class="dialog-close" id="closeDialog">×</button>
+      <h2>Checkout Pesanan</h2>
+      <p class="muted">Isi data pembeli untuk menyelesaikan pembayaran.</p>
+      <label>Nama lengkap<input name="name" required placeholder="Nama pembeli"></label>
+      <label>Nomor WhatsApp<input name="phone" required placeholder="08xxxxxxxxxx"></label>
+      <label>Alamat pengiriman<textarea name="address" required placeholder="Alamat lengkap"></textarea></label>
+      <label>Metode pembayaran<select name="payment">
+        <option>QRIS</option>
+        <option>DANA</option>
+        <option>Transfer BCA</option>
+        <option>Transfer BRI</option>
+        <option>Transfer BNI</option>
+        <option>Transfer Mandiri</option>
+        <option>Transfer BSI</option>
+      </select></label>
+      <button class="black-btn full" type="submit">Bayar Sekarang</button>
+    </form>
+  </dialog>
+  <dialog id="successDialog" class="success-dialog">
+    <div class="success-icon">✓</div>
+    <h2>Pembayaran Berhasil!</h2>
+    <p class="muted">Terima kasih, <b id="successName"></b>. Pesananmu sedang kami proses.</p>
+    <div class="success-detail">
+      <p><span>Produk</span><b id="successProduct"></b></p>
+      <p><span>Metode</span><b id="successPayment"></b></p>
+      <p><span>Total</span><b id="successTotal"></b></p>
+    </div>
+    <button class="black-btn full" id="closeSuccess">Lihat Riwayat Pembelian</button>
+  </dialog>
+
+  <dialog id="detailDialog" class="detail-dialog">
+    <button type="button" class="dialog-close" id="closeDetail" aria-label="Tutup">×</button>
+    <div id="detailContent"></div>
+  </dialog>
+  <dialog id="pendingDialog" class="success-dialog">
+    <div class="pending-icon">⌛</div>
+    <h2>Pesanan Dibuat — Menunggu Pembayaran</h2>
+    <p class="muted">Pesanan belum lunas. Jangan anggap transaksi berhasil sebelum pembayaran diverifikasi.</p>
+    <div class="success-detail">
+      <p><span>Nomor pesanan</span><b id="pendingId"></b></p>
+      <p><span>Metode</span><b id="pendingMethod"></b></p>
+      <p><span>Total</span><b id="pendingTotal"></b></p>
+      <p><span>Status</span><b>Menunggu Pembayaran</b></p>
+    </div>
+    <p id="paymentInstruction" class="payment-warning"></p>
+    <button class="black-btn full" id="closePending">Tutup</button>
+  </dialog>
+\n  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
